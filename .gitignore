@@ -41,7 +41,6 @@ yarn-error.*
 
 # local env files
 .env
-.env.example
 
 # flutter temp
 .dart_tool/
